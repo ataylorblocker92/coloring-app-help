@@ -1,0 +1,16 @@
+@font-face { font-family: Grandstander; font-weight: 800; src: url(Grandstander_800ExtraBold.ttf); }
+@font-face { font-family: Andika; src: url(Andika_400Regular.ttf); }
+@font-face { font-family: Andika; font-weight: 700; src: url(Andika_700Bold.ttf); }
+* { box-sizing: border-box; }
+body { margin: 0; color: #1f1d2b; background: #fff; font: 18px/1.6 Andika, sans-serif; }
+header { background: #ffd02e; border-bottom: 3px solid #1f1d2b; }
+header > div, main { max-width: 680px; margin: 0 auto; padding: 24px 20px; }
+header > div { display: flex; align-items: center; gap: 18px; padding-block: 32px; }
+header img { width: 72px; border: 3px solid #1f1d2b; border-radius: 18px; }
+h1, h2 { font-family: Grandstander, sans-serif; font-weight: 800; line-height: 1.15; text-wrap: balance; }
+h1 { margin: 0; font-size: clamp(30px, 7vw, 42px); }
+h2 { margin: 32px 0 6px; font-size: 23px; }
+p { margin: 0 0 12px; }
+a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #1f1d2b; outline-offset: 3px; }
+footer { margin-top: 40px; padding-top: 16px; border-top: 3px solid #1f1d2b; }
